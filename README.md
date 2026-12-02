@@ -6,6 +6,8 @@ An AI agent skill that grounds web, app, and UI design in all **348 curated colo
 
 **The fix:** Give the agent a deterministic palette search tool and four strict color rules.
 
+![Before and after using Sanzo Wada Color Palettes](assets/before-after.png)
+
 ---
 
 ## The Four Principles
